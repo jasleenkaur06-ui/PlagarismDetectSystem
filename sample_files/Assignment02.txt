@@ -1,0 +1,2 @@
+Machine learning is a field of artificial intelligence.
+It allows computers to learn from data without explicit programming.
